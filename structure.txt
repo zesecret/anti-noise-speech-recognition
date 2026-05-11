@@ -1,0 +1,17 @@
+voice-command-agent/
+├── README.md
+├── .gitignore
+├── data/
+│   ├── raw_audio/          # 原始音频文件
+│   ├── noisy_samples/      # 加噪样本
+│   └── transcripts/        # 转写文本
+├── models/                 # 训练好的模型文件
+├── src/
+│   ├── asr/                # 语音识别相关代码
+│   ├── agent/              # AI Agent 相关代码
+│   └── frontend/           # 前端演示界面
+├── docs/
+│   ├── 项目规划书.md
+│   └── 周报/
+├── notebooks/              # Jupyter Notebook试验
+└── requirements.txt        # 环境依赖
